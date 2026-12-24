@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hey folks, I'm EPLarsen989
 
-<!--
-**EPLarsen989/EPLarsen989** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cloud engineer · Python & SQL
 
-Here are some ideas to get you started:
+> Hi ✌️ Computer engineering student — TypeScript & Node.js — baking 🚀
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💬 Ask me about web performance
+- ⚡ Loves board games
+- 🔨 Building a home lab setup
+- 🧪 Exploring side projects
+- `Scala`
+- `SQL & PostgreSQL`
+- `JavaScript`
+- `Java & Kotlin`
+- `TypeScript`
+- `Python & PyTorch`
+
+---
+
+_Simplicity is prerequisite for reliability. — Edsger W. Dijkstra_
